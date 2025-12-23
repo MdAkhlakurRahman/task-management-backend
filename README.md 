@@ -1,0 +1,55 @@
+# Task Management Backend API
+
+A production-ready backend REST API for managing tasks, built using Java and Spring Boot.
+
+---
+
+## 🚀 Tech Stack
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Maven
+
+---
+
+## ✨ Features
+- Create, Read, Update, Delete (CRUD) APIs for tasks
+- RESTful API design
+- Layered architecture (Controller, Service, Repository)
+- Input validation
+- Global exception handling
+- Pagination & sorting support
+
+---
+
+## 🧱 Architecture
+Controller → Service → Repository → Database
+
+
+---
+
+## 🔗 API Endpoints
+
+| Method | Endpoint | Description |
+|------|---------|-------------|
+| POST | /api/tasks | Create task |
+| GET | /api/tasks | Get all tasks |
+| GET | /api/tasks/{id} | Get task by ID |
+| PUT | /api/tasks/{id} | Update task |
+| DELETE | /api/tasks/{id} | Delete task |
+
+---
+
+## 🛠 How to Run Locally
+1. Clone the repository
+2. Configure MySQL in `application.yml`
+3. Run the Spring Boot application
+4. Test APIs using Postman or Swagger
+
+---
+
+## 👨‍💻 Author
+**Md Akhlakur Rahman**
+Backend Developer | Java | Spring Boot
